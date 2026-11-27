@@ -12,7 +12,7 @@
 
 ---
 
-## 🚀 Sobre Mí
+## 🚀 About me
 
 🏛️ **5+ years** of professional experience in **Social Architecture** and the management of community-scale projects/construction. Founder of [Comuna Cooperativa](https://www.instagram.com/comuna.cooperativa/).
 

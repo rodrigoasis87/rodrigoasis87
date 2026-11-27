@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://github.com/rodrigoasis87/rodrigoasis87/assets/73196362/39728bca-ec98-44bb-b298-97fab89dceed" alt="Rodrigo Asis" height="200" style="border-radius: 50%;">
   
-  # 👋 Hello stranger, thanks for visit =)
+  # 👋 Hello stranger
   
   ### 🏗️ Arquitecto Social → 💻 Desarrollador Backend → 🤖 AI Python Developer
   

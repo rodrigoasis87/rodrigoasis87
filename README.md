@@ -14,15 +14,15 @@
 
 ## 🚀 Sobre Mí
 
-🏛️ **5+ años** de ejercicio profesional en **Arquitectura Social** y dirección de obras/proyectos de escala comunitaria. Fundador de [Comuna Cooperativa](https://www.instagram.com/comuna.cooperativa/).
+🏛️ **5+ years** of professional experience in **Social Architecture** and the management of community-scale projects/construction. Founder of [Comuna Cooperativa](https://www.instagram.com/comuna.cooperativa/).
 
-💻 **4+ años Desarrollador Backend & AI** enfocado en el diseño e implementación de APIs RESTful, arquitecturas de agentes, RAG y servidores MCP.
+💻 **4+ years as a Backend & AI Develop**, focused on the design and implementation of RESTful APIs, agent architectures, RAG, and MCP servers.
 
-🎓 Cursando la **Licenciatura en Machine Learning** para profundizar en los fundamentos teóricos y modelos de IA avanzados.
+🎓 Currently pursuing a **degree in Machine Learning** to deepen knowledge of theoretical foundations and advanced AI models.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Tech-Stack 
 
 <div align="center">
 
@@ -58,72 +58,57 @@
 
 ---
 
-## 🎯 Proyectos Destacados
+## 🎯 Featured Projects
 
 ### 🏢 **Enterprise MCP Server (BI Analytics)**
-> **Servidor Model Context Protocol para consulta en lenguaje natural sobre métricas de centros comerciales**
-- ⚡ Arquitectura MCP con backend en Python y validaciones estrictas en Pydantic para Tool Calling
-- 🚀 Cache Warming pipeline con **Polars** y persistencia en **Parquet** para eliminar latencias de red
-- 📊 Motor analítico en **DuckDB** con arquitectura Zero-Copy para consultas in-memory sobre cientos de miles de registros
-- 🧪 Testing de paridad E2E con Postman garantizando cálculo matemático exacto sin alucinaciones de LLM
+> **Model Context Protocol (MCP) server for natural language querying of shopping center metrics**
+- ⚡ MCP architecture with a Python backend and strict Pydantic validations for tool calling
+- 🚀 Cache-warming pipeline using **Polars** with persistence in **Parquet** format to eliminate network latency
+- 📊 Analytical engine powered by **DuckDB** with a zero-copy architecture for in-memory querying of hundreds of thousands of records
+- 🧪 End-to-end (E2E) parity testing via Postman, ensuring precise mathematical calculations without LLM hallucinations
 
 ### 🔍 **Semantic Recommender Agent (In Progress)**
-> **Agente de recomendación con búsqueda híbrida y grafos de conocimiento**
-- 🧠 Estrategia de búsqueda híbrida combinando recuperación léxica y semántica
-- 🕸️ Utilización de **Neo4j** para modelado de grafos de conocimiento y relaciones complejas
-- 🐍 Integración con ecosistema Python para orquestación de agentes
+> **Recommendation agent featuring hybrid search and knowledge graphs**
+- 🧠 Hybrid search strategy combining lexical and semantic retrieval
+- 🕸️ Use of **Neo4j** for knowledge graph modeling and complex relationship mapping
+- 🐍 Integration with the Python ecosystem for agent orchestration
 
 ### 🤖 **Disia AI Generator**
-> **Generación de contenido en lenguaje natural para empresa española**
-- 🔍 Scrapeo inteligente de publicaciones en LinkedIn
-- ⚡ Backend robusto con Python, FastAPI y LangChain
-- 🧠 Fine-tuning en OpenAI para entrenar modelos con diferentes estilos
-- 🎨 Frontend moderno con React
-- 🐳 Contenerización de microservicios con Docker
-- ☁️ Despliegue en la nube con GCP
+> **Natural language content generation for a Spanish company**
+- 🔍 Intelligent scraping of LinkedIn posts
+- ⚡ Backend built with Python, FastAPI, and LangChain
+- 🧠 Fine-tuning of OpenAI models to support various writing styles
+- 🎨 Frontend developed with React
+- 🐳 Microservices containerization using Docker
+- ☁️ Cloud deployment on GCP
 
 ### 💬 **Disia AI Chatbot**
-> **Demo para centro comercial de lujo de Madrid**
-- 🧠 Sistema RAG (Retrieval-Augmented Generation)
-- 🔍 Base de datos vectorial con Qdrant
-- 🖥️ Frontend desarrollado en React
+> **Demo for a luxury shopping mall in Madrid**
+- 🧠 RAG (Retrieval-Augmented Generation) system
+- 🔍 Vector database powered by Qdrant
+- 🖥️ Frontend developed in React
 
-### 🍽️ **Donatello** - [Ver Código](https://github.com/IgrowkerTraining/i002-donatello-back-python)
-> **SaaS para locales gastronómicos**
-- 🐍 Backend en Python con Django y Django Rest Framework
-- 🗄️ Base de datos PostgreSQL optimizada
-- 📊 Endpoints para reportes y analítica avanzada
+### 🍽️ **Donatello** - [View Code](https://github.com/IgrowkerTraining/i002-donatello-back-python)
+> **SaaS for dining and hospitality establishments**
+- 🐍 Python backend built with Django and Django Rest Framework
+- 🗄️ Optimized PostgreSQL database
+- 📊 Endpoints for reporting and advanced analytics
 
-### 🌍 **Ugo!**
-> **Marketplace de Experiencias Turísticas (Simulación End-to-End)**
-- ⚡ APIs desarrolladas con Python y FastAPI para consumo de BFF
-- 🔗 Integración con MongoDB para almacenamiento no relacional
-- 📊 Panel administrativo con Streamlit para carga e ingesta de datos
 
 ---
 
-## 📈 Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rodrigoasis87&show_icons=true&theme=radical&hide_border=true" alt="Estadísticas de GitHub" />
-  
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rodrigoasis87&layout=compact&theme=radical&hide_border=true" alt="Lenguajes más utilizados" />
-</div>
-
----
-
-## 💼 ¿Estás buscando un AI Python Developer?
+## 💼 Looking AI Python Developer?
 
 <div align="center">
   
-  ### 🎯 **Encontraste al indicado**
+  ### 🎯 **You found it**
   
-  ✅ **Sólida arquitectura Backend & desarrollo de Agentes de IA**  
-  ✅ **Capacidad de liderazgo técnico y resolución de problemas complejos**  
-  ✅ **Fuerte compromiso con la precisión de datos y buenas prácticas**  
-  ✅ **Experiencia real puenteando visión de negocio con ejecución técnica**  
-  
-  ### 🚀 **Estoy buscando proyectos desafiantes**
+  ✅ **Solid backend architecture & AI agent development**
+  ✅ **Technical leadership and complex problem-solving skills**
+  ✅ **Strong commitment to data accuracy and best practices**
+  ✅ **Proven experience bridging business vision with technical execution**
+
+  ### 🚀 **I am looking for challenging projects**
   
   <a href="https://www.linkedin.com/in/rodrigo-asis/" target="_blank">
     <img src="https://img.shields.io/badge/¡Let's_Talk!-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contactar"/>
